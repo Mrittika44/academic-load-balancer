@@ -1,0 +1,27 @@
+# --- Environment / Secrets ---
+.env
+# --- Python / Backend ---
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv
+*.db
+backend/*.log
+backend/*.txt
+!backend/requirements.txt
+# --- Node / Frontend ---
+node_modules/
+dist/
+dist-ssr
+*.local
+frontend/*.log
+# --- IDEs / Editors ---
+.vscode/
+.idea/
+*.swp
+*.swo
+# --- OS Specific ---
+.DS_Store
+Thumbs.db
+
